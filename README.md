@@ -1,4 +1,4 @@
-# Stochastic Path Measures for Galaxy Formation on Layered Halo Graphs
+# Path Measures for Stochastic Galaxy Formation on Layered Halo Graphs
 
 - This repository presents the training and inference workflow used in https://arxiv.org/pdf/2603.15128
 - The layered halo graph organizes the merger histories of a main halo and its subhalos into a single, connected layered object, explicitly encoding spatial connections via host edges and causal connections through temporal edges.
