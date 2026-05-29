@@ -8,6 +8,8 @@
 
 Rank-1 layered halo graph constructed from the TNG50-1 data.
 
+Recent talk slides are available under the docs folder. For a quicker introduction, see [GPLM-AIDA2026.pdf](docs/GPLM-AIDA2026.pdf), a 15-minute talk for an astrophysics audience; [GPLM-NPhiS26](docs/GPLM-NPhiS26.pdf) is a 25-minute talk with more theoretical background.
+
 For any questions, comments, and potential collaborations, please contact [yangdn_at_pmo.ac.cn].
 
 ---
